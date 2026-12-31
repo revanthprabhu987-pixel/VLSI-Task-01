@@ -1,0 +1,5 @@
+Source rows checked: 16
+Source columns: case_id, reset, enable, input_a, input_b, expected_output
+Rows with computed output matching expected_output: 16/16
+All rows match: True
+Derived Boolean equation: Y = NOT(reset) AND enable AND input_a AND input_b

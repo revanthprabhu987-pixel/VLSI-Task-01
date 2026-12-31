@@ -1,0 +1,25 @@
+SWYNEX VLSI INTERNSHIP - TASK 01: SPECIFY LOGIC
+Validation execution evidence
+Execution method: Python validation script / equivalent logic function
+Logic: output = NOT reset AND enable AND input_a AND input_b
+
+T01 - Normal input
+Inputs: {'reset': 0, 'enable': 1, 'input_a': 1, 'input_b': 1}
+Expected: Output = 1
+Observed: Output = 1
+Result: PASS
+Evidence: Executed with inputs {'reset': 0, 'enable': 1, 'input_a': 1, 'input_b': 1}; function returned 1.
+
+T02 - Missing or empty input
+Inputs: {'reset': 0, 'enable': 1, 'input_a': None, 'input_b': 1}
+Expected: Reject input with a missing-value error
+Observed: Rejected: Missing input: reset, enable, input_a and input_b are required.
+Result: PASS
+Evidence: Executed with inputs {'reset': 0, 'enable': 1, 'input_a': None, 'input_b': 1}; function raised ValueError: Missing input: reset, enable, input_a and input_b are required.
+
+T03 - Constraint violation
+Inputs: {'reset': 0, 'enable': 1, 'input_a': 2, 'input_b': 1}
+Expected: Reject input with a binary-range error
+Observed: Rejected: Constraint violation: reset, enable, input_a and input_b must be 0 or 1.
+Result: PASS
+Evidence: Executed with inputs {'reset': 0, 'enable': 1, 'input_a': 2, 'input_b': 1}; function raised ValueError: Constraint violation: reset, enable, input_a and input_b must be 0 or 1.

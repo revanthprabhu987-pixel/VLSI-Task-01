@@ -1,0 +1,8 @@
+ORIGINAL-TO-OUTPUT WORKFLOW
+1. Original source: original_practice_data.csv (unchanged copy of supplied practice-data.csv).
+2. Reference: data_dictionary.csv defines the six field names.
+3. Logic specification: truth_table.csv and Boolean equation in README.md.
+4. Processing: validate_task.py reads the original CSV and computes observed_output.
+5. Working result: working_output.csv contains computed output and expected-value comparison.
+6. Validation: validation_results.csv and Evidence/*.txt record the three required test cases and dataset comparison.
+7. Report: README_Report.pdf summarizes objective, truth table, assumptions, validation and reproduction steps.
